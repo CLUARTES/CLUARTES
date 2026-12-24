@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-celular.svg">
   <img src="assets/banner.svg" width="100%" alt="Constanza Luarte. Ingeniería Civil Industrial con foco en datos, BI e IA.">
 </picture>
+</p>
 
 Estoy en el último semestre de Ingeniería Civil Industrial en la Universidad de Concepción, con minor en Business Intelligence. Me gusta partir de datos desordenados y llegar a algo que otra persona pueda usar, como un dashboard, un modelo o una app.
 
