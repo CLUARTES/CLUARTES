@@ -14,9 +14,9 @@ Hoy analizo datos en el proyecto de investigación Apptivate y busco práctica p
 ## Proyectos
 
 <p align="center">
-<a href="https://goals.apptivate.cl/"><img src="assets/proyecto-apptivate.svg" width="276" alt="Apptivate. App para sostener el hábito de ejercicio. Creé sus rutinas, analizo los datos y usaré machine learning para diseñar intervenciones. Python, SQL, R y análisis factorial. Conocer la app."></a>
-<a href="https://github.com/CLUARTES/SIMU"><img src="assets/proyecto-simu.svg" width="276" alt="SIMU. Recomienda carreras según tus puntajes e intereses. Limpié los datos, diseñé la interfaz y entrené los primeros modelos. Python, pandas, Streamlit, scikit-learn y NLP. Ver proyecto."></a>
-<a href="https://github.com/CLUARTES/Analisis-multidimensional-de-brechas-socioeconomicas-Chile"><img src="assets/proyecto-brechas.svg" width="276" alt="Brechas en Chile. Dashboard en dupla sobre ingreso, pobreza y empleo por región. Preparé los datos, los gráficos y el análisis espacial. Python, pandas, Plotly, Streamlit e índice de Moran. Ver proyecto."></a>
+<a href="https://goals.apptivate.cl/"><img src="assets/proyecto-apptivate.svg" width="268" alt="Apptivate. App para sostener el hábito de ejercicio. Creé sus rutinas, analizo los datos y usaré machine learning para diseñar intervenciones. Python, SQL, R y análisis factorial. Conocer la app."></a>
+<a href="https://github.com/CLUARTES/SIMU"><img src="assets/proyecto-simu.svg" width="268" alt="SIMU. Recomienda carreras según tus puntajes e intereses. Limpié los datos, diseñé la interfaz y entrené los primeros modelos. Python, pandas, Streamlit, scikit-learn y NLP. Ver proyecto."></a>
+<a href="https://github.com/CLUARTES/Analisis-multidimensional-de-brechas-socioeconomicas-Chile"><img src="assets/proyecto-brechas.svg" width="268" alt="Brechas en Chile. Dashboard en dupla sobre ingreso, pobreza y empleo por región. Preparé los datos, los gráficos y el análisis espacial. Python, pandas, Plotly, Streamlit e índice de Moran. Ver proyecto."></a>
 </p>
 
 ## Herramientas
