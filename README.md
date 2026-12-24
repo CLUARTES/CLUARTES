@@ -1,9 +1,7 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-celular.svg">
-  <img src="assets/banner.svg" width="100%" alt="Constanza Luarte. Ingeniería Civil Industrial con foco en datos, BI e IA. Horizonte nocturno donde cada edificio es una región de Chile.">
+  <img src="assets/banner.svg" width="100%" alt="Constanza Luarte. Ingeniería Civil Industrial con foco en datos, BI e IA.">
 </picture>
-
-<sub>Cada edificio es una región de Chile, de Arica a Magallanes. Más alto es más ingreso per cápita y las ventanas apagadas son el porcentaje de personas en pobreza, según la CASEN 2024. El rosado es el Biobío.</sub>
 
 Estoy en el último semestre de Ingeniería Civil Industrial en la Universidad de Concepción, con minor en Business Intelligence. Me gusta partir de datos desordenados y llegar a algo que otra persona pueda usar, como un dashboard, un modelo o una app.
 
