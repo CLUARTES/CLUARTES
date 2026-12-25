@@ -9,7 +9,7 @@ Estoy en el último semestre de Ingeniería Civil Industrial en la Universidad d
 
 Hoy analizo datos en el proyecto de investigación Apptivate y busco práctica profesional en datos, BI o automatización.
 
-<a href="https://www.linkedin.com/in/constanza-luarte-salazar-303350237"><img src="assets/linkedin.svg" height="44" alt="Conversemos en LinkedIn"></a>
+<a href="https://www.linkedin.com/in/constanza-luarte-salazar-303350237"><img src="assets/linkedin.svg" height="44" alt="LinkedIn"></a>
 
 ## Proyectos
 
